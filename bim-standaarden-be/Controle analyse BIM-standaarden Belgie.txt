@@ -1,0 +1,141 @@
+CONTROLE VOOR OPLEVERING
+Taak: Analyse BIM-standaarden België (stap 1) en omzetting naar eigen stijl
+Datum controle: 14/12/2026
+
+Opgeleverd:
+- 2026-12-12_Analyse_BIM-standaarden_Belgie_ISO19650_Revit.docx (Velph-sjabloon 03 Architectuur, 14 pagina's)
+- 2026-12-12_Keuzelijst_BIM-standaarden_Belgie.xlsx (Velph-kleuren, Calibri; 4 tabbladen)
+- index.html + online pagina https://claude.ai/artifact/2AQp6AmNW9hSgXzCxWrmeV (Velph-licht, logo en gevelfoto uit sjabloon 03)
+
+======================================================================
+1. BESTANDENLIJST
+======================================================================
+
+Binnengekomen in het gesprek
+- 03c4f891-autodesk-revit-bim-software-main.zip
+  Status: volledig gelezen (tekstbestanden), afbeeldingen overgeslagen.
+  README.md, LICENSE, .gitignore, workflow-YAML, .github/mQVoclvauPOcCmM en index.html volledig gelezen;
+  de versleutelde inhoud van index.html statisch ontsleuteld (niet uitgevoerd) en doorzocht op commando's en URL's,
+  niet regel per regel gelezen (49.720 tekens). files/preview.png en files/button.png niet bekeken.
+  Conclusie: malware-lokpagina, geen BIM-inhoud. Uitgepakte bestanden daarna verwijderd.
+
+Zelf geopend – Buildwise (PDF, tekstlaag via pdftotext; figuren niet bekeken)
+- bim_framework_published_230403.pdf (65 p.)
+  Status: volledig gelezen (tekstlaag, 964 regels). Figuren en schema's enkel via hun tekst.
+- d4c_afsprakenstelsel_paper_vfeb2024.pdf (25 p.)
+  Status: gedeeltelijk gelezen: regel 1-420 van 613 (t.e.m. § 3.2.5, ± p. 16 van 25).
+  Niet gelezen: § 3.2.6 tot 6 (gebruik data dictionary, data templates, workflow, protocol).
+- artikel-phases-bouwindustrie-v2-nl-bim.pdf (23 p.)
+  Status: gedeeltelijk gelezen: regel 1-330 van 539 (t.e.m. § 4.7, ± p. 15 van 23).
+  Niet gelezen: rest van § 4.7, conclusie en bijlagen A-F (o.a. mapping-tabel Annex F).
+- werkdocument_afsprakenstelsel_v2.pdf (26 p.)
+  Status: overgeslagen (gedownload, niet gelezen; niet nodig na lezing van de paper).
+- winnaar-bimup_agentschap-het-facilitair-bedrijf.pdf (1 p.)
+  Status: volledig gelezen.
+- Buildwise-pagina NBN EN ISO 19650-2 ANB:2024
+  Status: volledig gelezen (enkel metadata; de norm zelf zit achter login).
+- Buildwise-pagina Open DMS
+  Status: gedeeltelijk gelezen: alleen paginakader, inhoud wordt via JavaScript geladen.
+- Presentatie BIM-protocol ISO 19650 (leanbouwen.pxl.be)
+  Status: overgeslagen (netwerk geblokkeerd).
+
+Zelf geopend – Belgische ISO 19650-wiki (Notion)
+- Hoofdpagina 'Wiki ISO 19650 Belge'
+  Status: gedeeltelijk gelezen: enkel de structuur en de titels van de subpagina's.
+- Subpagina's CDE, informatiestandaard, federatie, TIDP/MIDP, BEP
+  Status: overgeslagen (ophalen via de Notion-interface werd geweigerd; webfetch kon de host niet bereiken).
+
+Zelf geopend – Revit Standards Foundation
+- revitstandards.org: home, downloads, over, FAQ, nieuwsberichten BERS en NLRS 3.1.1, stakeholder Regie der Gebouwen
+  Status: gedeeltelijk gelezen: telkens de eerste 2.500-5.000 tekens van de paginatekst.
+- BERS v1.0, BERSnl v2.0.0, NLRS 3.1.1-document, MEP Family Guide, RS Framework
+  Status: overgeslagen (download vraagt login).
+- GitHub RevitStandards/NLRS_Shared_Parameters
+  Status: gedeeltelijk gelezen. 'NLRS_Shared Parameters - Algemeen.txt': kop, groepen, aantal (952) en de eerste
+  ±50 parameternamen. Overige .txt-bestanden konden niet correct gedecodeerd worden (telling gaf 0); Bronbestand.xlsx niet geopend.
+- GitHub RevitStandards/NLRS_Revit_Settings – Naamgenerator_NLRS-3.1.1.xlsx
+  Status: gedeeltelijk gelezen. Tabbladen 'Uitleg' en 'Naamgeving Objecten (3.1.1)' volledig;
+  'VOL_' en 'AFK_' eerste 25 rijen; '<pos1>' volledig; '<pos2>' en '<pos3>' eerste 25 rijen;
+  '<pos4>' tot '<pos7>', 'NL-SfB_Tabel 1_Versie 2021', 'NL-SfB_Tabel 3', 'SubCategory', 'Shortcuts' niet gelezen.
+  Overige bestanden in deze repository (Assembly Codes, keynotes, revit.ini, categorieën): overgeslagen (alleen bestandsnamen gezien).
+- GitHub RevitStandards/NLRS_IFC_settings en NLRS_Changelogs
+  Status: overgeslagen (alleen bestandsnamen gezien).
+
+Zelf geopend – overige
+- Forum Standaardisatie, expertadvies NLRS versiewijziging (14/06/2024, 14 p.)
+  Status: gedeeltelijk gelezen: regel 1-150 van 475 (hoofdstuk 1 tot 4).
+- Webzoekresultaten (Buildwise, NBN, Vlaanderen, NLBE-SfB, Dutch Revit Standards)
+  Status: gedeeltelijk gelezen (alleen de samenvattingen van de zoektool, niet de pagina's zelf).
+- digitalconstruction.be, bimloket.nl, bersnl.netlify.app, digigo.nu
+  Status: overgeslagen (netwerk geblokkeerd).
+
+Velph-sjablonen (voor de opmaak)
+- Velph_Word_03_Architectuur.dotx
+  Status: volledig gelezen voor zover nodig: structuur, stijlen, voorblad, voorbeeldtabel, voettekst, afbeeldingen.
+  image1.png (logo) en image5.png (gevelfoto) gebruikt in de webpagina.
+
+======================================================================
+2. VERONDERSTELLINGEN
+======================================================================
+- 'Zet dit om in mijn eigen stijl' = alle drie de bestanden en de online pagina in Velph-stijl (bevestigd in de vraag), Word op sjabloon 03 Architectuur (bevestigd).
+- Voorblad Word: Projectnummer 'n.v.t.', Opdrachtgever 'Intern', Auteur 'Velph' – zelf ingevuld, geen gegevens aangeleverd.
+- Voettekst Word: '[Projectnummer] • [Documenttitel]' vervangen door 'BIM-standaarden BE • Analyse ISO 19650 / Revit'.
+- Datum en versie in de documenten blijven 12/12/2026 en 0.1 (inhoud is niet gewijzigd, enkel de stijl).
+- Er is geen officieel Velph Excel-sjabloon; de Excel kreeg alleen Velph-blauw (0B0072), Calibri en warmgrijze invulcellen (F6F5F2).
+- Webpagina: thema Velph-licht (pagina om te delen); 'te bevestigen' in koraalrood als enige accent; donkere modus zelf afgeleid (geen Velph-norm voor donker-licht).
+- Het Velph-logo en de gevelfoto komen uit het Word-sjabloon 03; aangenomen dat dit het echte logo is.
+- In de tekst van § 2 staat nog 'Niet bedrijfsspecifiek: de keuzes zijn algemeen…'. Dat klopt voor de inhoud, maar het document heeft nu wel Velph-opmaak.
+- Inhoudelijke keuzes en aanbevelingen (BERSnl als basis, NLBE-SfB, STL-fasering, IFC 4 RV, UK-codes als terugval) zijn eigen afwegingen op basis van de gelezen bronnen, aangeduid met de zekerheidslabels in het rapport.
+- UK-status- en revisiecodes (S0-S7, A, B, CR, P01.01/P01/C01) komen uit algemene kennis van de Britse bijlage, niet uit een gelezen bron in deze sessie.
+- Normjaartallen ISO 19650-4 (2022), -5 (2020), -6 (2025), ISO 16739-1:2024, IDS 1.0 (2024), ISO 7817-1 komen uit algemene kennis; Belgische overname staat als open punt.
+- 'Recent' als datum bij STL en HFB-kader: geen exacte datum gevonden.
+
+======================================================================
+3. FOUTEN IN DE BESTANDEN
+======================================================================
+Naamgenerator_NLRS-3.1.1.xlsx
+- Tabblad 'VOL_Naamgeving Objecten (3.1.1)', blok '3.1 System Families': voorbeeld 'NLRS | Bodemvoorzieningen | Air Terminals | metselwerk 100mm'
+  geeft resultaat 'NLRS_11_AIR_metselwerk 100mm_gen_rsf'. Inhoudelijk tegenstrijdig: metselwerk is geen Air Terminal en geen bodemvoorziening.
+  Tabblad 'AFK_' geeft voor hetzelfde blok wel '21 | WA' (Buitenwanden, Walls). Vermoedelijk een vergeten keuzelijstwaarde.
+- Tabblad '<pos2>': bij code 22 staat als omschrijving alleen 'Ve' (afgebroken; in NL-SfB is 22 'Binnenwanden').
+- Tabblad '<pos2>': 'NIET-GEBAKKKEN KUNSTSTEEN' (drie k's) – spelfout.
+- Tabblad '<pos2>': code 'f2' komt twee keer voor met verschillende omschrijvingen.
+- Tabblad '<pos2>' en '8.1 Naamgeving Shared Parameters': 'Dicipline' – spelfout (Discipline). '3.5/8.1': 'omschrjving' – spelfout.
+- Tabblad 'Naamgeving Objecten', 3.6: 'verkooptekenig' – spelfout (verkooptekening). 3.6: 'Gebuik' – spelfout.
+
+bim_framework_published_230403.pdf
+- Inleiding: 'NBN EN ISO 19560-1/2:2019' – cijferfout, moet 19650 zijn.
+- Diverse plaatsen: 'responsabilities', 'recieve', 'continiously', 'Projet', 'delivrables' – Engelse spelfouten.
+
+d4c_afsprakenstelsel_paper_vfeb2024.pdf
+- § 3.2.1: 'Definitie in het Engel' (afgebroken, 'Engels'); voetnoot 2: 'goedkgekeurd'; § 1.1: 'geenzins' – spelfouten.
+
+Webzoekresultaat 'Dutch Revit Standards'
+- Vermeldt de GitHub-organisatie 'DutchRevitStandards'; die bestaat niet (404). De echte organisatie is 'RevitStandards'.
+
+Eigen opgeleverde bestanden
+- Geen inhoudelijke fouten gevonden in de gelezen delen. Gecontroleerd: geen '[' -placeholders in de PDF-omzetting van het Word-rapport,
+  geen horizontaal scrollen van de webpagina op 390 px, geen scriptfouten.
+
+Zegt niets over de niet-gelezen delen van de bronnen hierboven.
+
+======================================================================
+4. NAZICHT
+======================================================================
+- Elke status is te controleren: per bron staat het gelezen deel (regels, tabbladen of pagina's).
+- De belangrijkste beperking: de twee kernbronnen (ANB:2024 en de BERS-documenten) en de subpagina's van de Belgische wiki
+  zijn niet gelezen. Alles over containernaamgeving, statuscodes, BERS-voorvoegsels en BERS-specifieke MEP-regels steunt dus
+  op afgeleide bronnen en staat in het rapport als 'te bevestigen'.
+- Het fouten-item over de shared-parameterbestanden is een leesprobleem aan mijn kant (decodering), geen bewezen fout in het bestand.
+- Open: uploads ANB:2024 en BERS; NLBE-SfB-tabel; templates Digital Construction; overweeg de zin 'Niet bedrijfsspecifiek' in § 2 aan te passen nu het document Velph-opmaak heeft.
+
+======================================================================
+AANVULLING 14/12/2026 – online pagina in Otherworldly-stijl
+======================================================================
+Bestanden: geen nieuwe bronnen gelezen; alleen index.html opnieuw opgemaakt en de online pagina opnieuw gepubliceerd.
+Veronderstellingen:
+- Enkel de online pagina in Otherworldly-donker (Chakra Petch, IBM Plex Sans, #0C1117, accent #39D0FF); Word en Excel blijven in Velph-stijl (bevestigd).
+- Velph-logo en gevelfoto verwijderd; in de kopregel staat de tekst 'Otherworldly' (geen logo aangeleverd).
+- De pagina blijft donker, ook als de lezer een licht thema gebruikt.
+- 'Te bevestigen' in oranje (#FFB547, label 'let op' uit het designsysteem); de legende is aangepast naar cyaan/oranje/grijsblauw.
+Fouten: geen; getest op 1280 en 390 px breed, geen horizontaal scrollen, geen scriptfouten.
