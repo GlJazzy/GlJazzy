@@ -128,3 +128,14 @@ Zegt niets over de niet-gelezen delen van de bronnen hierboven.
   op afgeleide bronnen en staat in het rapport als 'te bevestigen'.
 - Het fouten-item over de shared-parameterbestanden is een leesprobleem aan mijn kant (decodering), geen bewezen fout in het bestand.
 - Open: uploads ANB:2024 en BERS; NLBE-SfB-tabel; templates Digital Construction; overweeg de zin 'Niet bedrijfsspecifiek' in § 2 aan te passen nu het document Velph-opmaak heeft.
+
+======================================================================
+AANVULLING 14/12/2026 – online pagina in Otherworldly-stijl
+======================================================================
+Bestanden: geen nieuwe bronnen gelezen; alleen index.html opnieuw opgemaakt en de online pagina opnieuw gepubliceerd.
+Veronderstellingen:
+- Enkel de online pagina in Otherworldly-donker (Chakra Petch, IBM Plex Sans, #0C1117, accent #39D0FF); Word en Excel blijven in Velph-stijl (bevestigd).
+- Velph-logo en gevelfoto verwijderd; in de kopregel staat de tekst 'Otherworldly' (geen logo aangeleverd).
+- De pagina blijft donker, ook als de lezer een licht thema gebruikt.
+- 'Te bevestigen' in oranje (#FFB547, label 'let op' uit het designsysteem); de legende is aangepast naar cyaan/oranje/grijsblauw.
+Fouten: geen; getest op 1280 en 390 px breed, geen horizontaal scrollen, geen scriptfouten.
